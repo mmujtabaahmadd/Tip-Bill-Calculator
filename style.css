@@ -1,0 +1,235 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #FFF5E6;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    color: #4B2E1F;
+}
+
+/* Main Container */
+.container {
+    background: #FFFDF8;
+    width: 100%;
+    max-width: 480px;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #E8D3B5;
+    box-shadow: 0 12px 35px rgba(91, 55, 28, 0.12);
+}
+
+/* Main Heading */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #6B351B;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Description */
+.container > p {
+    text-align: center;
+    color: #92745C;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Input Groups */
+.input-group {
+    margin-bottom: 22px;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    color: #6B351B;
+    margin-bottom: 9px;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #DEC5A4;
+    border-radius: 10px;
+    background: #FFFAF2;
+    color: #4B2E1F;
+    font-size: 15px;
+    font-family: 'DM Sans', sans-serif;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Input Focus */
+input:focus {
+    border-color: #A65D32;
+    box-shadow: 0 0 0 3px rgba(166, 93, 50, 0.12);
+    background: #FFFFFF;
+}
+
+/* Placeholder */
+input::placeholder {
+    color: #B6A08A;
+}
+
+/* Results Section */
+.results {
+    background: #F9E8D0;
+    border: 1px solid #E8C99F;
+    border-radius: 15px;
+    padding: 22px;
+    margin-top: 28px;
+    margin-bottom: 22px;
+}
+
+/* Results Heading */
+.results h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: #6B351B;
+    margin-bottom: 18px;
+}
+
+/* Individual Result */
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Result Values */
+.result-item span:last-child {
+    font-weight: 700;
+    color: #6B351B;
+}
+
+/* Highlight Result */
+.result-item.highlight {
+    border-top: 1px solid #D5B48A;
+    padding-top: 18px;
+    margin-bottom: 0;
+    font-weight: 700;
+    color: #542C17;
+}
+
+.result-item.highlight span:last-child {
+    font-size: 19px;
+    color: #6B351B;
+}
+
+/* Reset Button */
+button {
+    width: 100%;
+    padding: 14px;
+    background: #6B351B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+button:hover {
+    background: #8A4A28;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(91, 55, 28, 0.18);
+}
+
+/* Button Active */
+button:active {
+    transform: translateY(0);
+}
+
+/* Tablet Responsive */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 25px 16px;
+    }
+
+    .container {
+        max-width: 450px;
+        padding: 28px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 480px) {
+    body {
+        padding: 16px 12px;
+        align-items: center;
+    }
+
+    .container {
+        padding: 23px 18px;
+        border-radius: 16px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .container > p {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    input {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .results {
+        padding: 18px;
+    }
+
+    .results h2 {
+        font-size: 19px;
+    }
+
+    .result-item {
+        font-size: 14px;
+    }
+
+    .result-item.highlight span:last-child {
+        font-size: 17px;
+    }
+
+    button {
+        padding: 13px;
+        font-size: 14px;
+    }
+}

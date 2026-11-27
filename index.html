@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip & Bill Splitter Calculator</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Tip & Bill Splitter</h1>
+        <p>Calculate your tip and split the bill easily!</p>
+
+        <!-- Bill Amount -->
+        <div class="input-group">
+            <label for="bill">Bill Amount ($)</label>
+            <input type="number" id="bill" placeholder="Enter bill amount" min="0">
+        </div>
+
+        <!-- Tip Percentage -->
+        <div class="input-group">
+            <label for="tip">Tip Percentage (%)</label>
+            <input type="number" id="tip" value="15" min="0" placeholder="Enter tip percentage">
+        </div>
+
+        <!-- Number of People -->
+        <div class="input-group">
+            <label for="people">Number of People</label>
+            <input type="number" id="people" value="1" min="1" step="1">
+        </div>
+
+        <!-- Calculate Results -->
+        <div class="results">
+
+            <h2>Bill Summary</h2>
+
+            <div class="result-item">
+                <span>Tip Amount:</span>
+                <span>$<span id="tipAmount">0.00</span></span>
+            </div>
+
+            <div class="result-item">
+                <span>Total Bill:</span>
+                <span>$<span id="total">0.00</span></span>
+            </div>
+
+            <div class="result-item highlight">
+                <span>Each Person Pays:</span>
+                <span>$<span id="perPerson">0.00</span></span>
+            </div>
+
+        </div>
+
+        <!-- Reset Button -->
+        <button id="reset">Reset Calculator</button>
+
+    </div>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
